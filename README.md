@@ -80,7 +80,7 @@ https://github.com/EinsteinToolkit/AsterX.git
 
 * [WeylScalo](https://github.com/lwJi/SpacetimeX/tree/dev/WeylScalo)
 
-    - It requires thorn `CXUtils` from repo: `https://github.com/lwJi/CarpetXUtils`
+    - It requires thorns `CFormX` and `FiniteDiffX` from repo: `https://github.com/lwJi/UtilForge`
 
 
 ## Example Parfiles
